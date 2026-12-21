@@ -1,6 +1,7 @@
 node_modules/
 dist/*
 !dist/styles.css
+public/
 *.log
 .claude/
 .serena/
