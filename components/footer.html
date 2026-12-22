@@ -1,113 +1,139 @@
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  crossorigin="anonymous"
-  referrerpolicy="no-referrer"
-/>
 
-<footer class="relative overflow-hidden bg-silk-gradient pb-12 pt-8">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-  <!-- Extra gradient wash for depth (blends over the silk gradient) -->
-  <div aria-hidden="true"
-    class="pointer-events-none absolute inset-0"></div>
+<footer class="relative isolate overflow-hidden bg-silk-gradient pb-12 pt-8">
 
-  <!-- Ambient glows behind the glass so the blur has colour to pick up -->
-  <div aria-hidden="true"
-    class="pointer-events-none absolute -left-24 top-0 h-72 w-72 rounded-full bg-amberpurple-rich/50 blur-3xl"></div>
-  <div aria-hidden="true"
-    class="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-amberpurple-soft/75 blur-3xl"></div>
-  <div aria-hidden="true"
-    class="pointer-events-none absolute left-1/2 top-1/3 h-14 w-14 -translate-x-1/2 rounded-sm bg-fuchsia-400/50 blur-3xl"></div>
+  <!-- Background glows -->
+  <div aria-hidden="true" class="pointer-events-none absolute -left-24 top-0 h-72 w-72 rounded-full bg-amberpurple-rich/50 blur-3xl"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-amberpurple-soft/75 blur-3xl"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute left-1/2 top-1/3 h-14 w-14 -translate-x-1/2 rounded-sm bg-fuchsia-400/50 blur-3xl"></div>
 
-  <div class="section-wrap relative">
+  <div class="section-wrap relative z-10">
 
-    <!-- Glass card — sheen (before) + top hairline (after) -->
-    <div
-      class="relative rounded-[2rem] border border-white/20 p-7 sm:p-10
-             bg-[linear-gradient(135deg,rgba(255,255,255,0.14)_0%,rgba(255,255,255,0.06)_45%,rgba(255,255,255,0.10)_100%)]
-             backdrop-blur-[50px]
-              before:absolute before:inset-0 before:rounded-[2rem] before:bg-[linear-gradient(135deg,rgba(255,255,255,0.14)_0%,rgba(255,255,255,0.06)_45%,rgba(255,255,255,0.10)_100%)] before:opacity-0
-             after:content-['']">
+    <!-- Glass Card -->
+    <div class="relative isolate overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-7 shadow-xl backdrop-blur-[50px] sm:p-10">
 
-      <div class="grid gap-10 lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+      <!-- Glass effect (must not block clicks) -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 rounded-[2rem] bg-gradient-to-br from-white/15 via-white/5 to-white/10"></div>
+
+      <div class="relative z-10 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
 
         <!-- Brand -->
         <div>
-          <div class="flex items-center gap-3">
-            <a href="index.html" class="flex items-center">
-              <span
-                class="inline-flex items-center rounded-2xl border border-white/40 bg-white/90 p-2 shadow-sm backdrop-blur">
-                <img src="../assets/logo.png" alt="Amber Salon by Heer Logo" class="h-20 w-auto sm:h-20" />
-              </span>
-            </a>
-          </div>
+          <a href="./index.html" class="inline-flex items-center rounded-2xl border border-white/40 bg-white/90 p-2 shadow-sm transition hover:scale-105">
+            <img src="../assets/logo.png" alt="Amber Salon by Heer Logo" class="h-20 w-auto" />
+          </a>
 
           <p class="mt-5 max-w-md text-sm leading-7 text-white/75">
             A premium salon experience focused on beauty, comfort, hygiene, and confidence for every client.
           </p>
 
+          <!-- Social Links -->
           <div class="mt-5 flex gap-3">
-            <a href="https://www.instagram.com/amber_salon_byheer?gwpx=MXQ5NG5rMmQ3c3Q0dg%3D%3D" target="_blank" rel="noreferrer" aria-label="Instagram"
-              class="grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-white/10 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] backdrop-blur transition hover:-translate-y-0.5 hover:border-white/60 hover:bg-white hover:text-amberpurple-deep hover:shadow-md">
-              <i class="fab fa-instagram" aria-hidden="true"></i>
+
+            <a href="https://www.instagram.com/amber_salon_byheer/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              class="grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-white/10 text-white transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-amberpurple-deep">
+              <i class="fab fa-instagram"></i>
             </a>
-            <a href="https://www.facebook.com/p/Amber-salon-By-Heer-100095604667042/" target="_blank" rel="noreferrer" aria-label="Facebook"
-              class="grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-white/10 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] backdrop-blur transition hover:-translate-y-0.5 hover:border-white/60 hover:bg-white hover:text-amberpurple-deep hover:shadow-md">
-              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+
+            <a href="https://www.facebook.com/p/Amber-salon-By-Heer-100095604667042/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="grid h-10 w-10 place-items-center rounded-full border border-white/25 bg-white/10 text-white transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-amberpurple-deep">
+              <i class="fab fa-facebook-f"></i>
             </a>
+
           </div>
         </div>
 
-        <!-- Quick links -->
+        <!-- Quick Links -->
         <div>
-          <p class="text-xl font-bold text-amberpurple-soft">Quick Links</p>
+          <h3 class="text-xl font-bold text-amberpurple-soft">Quick Links</h3>
+
           <div class="mt-5 flex flex-col gap-3 text-sm text-white/75">
-            <a class="transition hover:text-white" href="./index.html">Home</a>
-            <a class="transition hover:text-white" href="./about.html">About Us</a>
-            <a class="transition hover:text-white" href="./menu.html">Menu</a>
-             <a class="transition hover:text-white" href="./packages.html">Packages</a>
-                    <a class="transition hover:text-white" href="./career.html">Careers</a>
+
+            <a href="./index.html" class="w-fit transition hover:translate-x-1 hover:text-white">Home</a>
+            <a href="./about.html" class="w-fit transition hover:translate-x-1 hover:text-white">About Us</a>
+            <a href="./menu.html" class="w-fit transition hover:translate-x-1 hover:text-white">Menu</a>
+            <a href="./packages.html" class="w-fit transition hover:translate-x-1 hover:text-white">Packages</a>
+            <a href="./career.html" class="w-fit transition hover:translate-x-1 hover:text-white">Careers</a>
+
           </div>
         </div>
 
-        <!-- Legal -->
+        <!-- Legal & Information -->
         <div>
-          <p class="text-xl font-bold text-amberpurple-soft">Legal</p>
+          <h3 class="text-xl font-bold text-amberpurple-soft">Explore</h3>
+
           <div class="mt-5 flex flex-col gap-3 text-sm text-white/75">
-           
-            <a class="transition hover:text-white" href="./gallery.html">Gallery</a>
-            <a class="transition hover:text-white" href="./contact.html">Contact</a>
-            <a class="transition hover:text-white" href="./privacy.html">Privacy Policy</a>
-            <a class="transition hover:text-white" href="./terms.html">Terms &amp; Conditions</a>
+
+            <a href="./gallery.html" class="w-fit transition hover:translate-x-1 hover:text-white">Gallery</a>
+            <a href="./contact.html" class="w-fit transition hover:translate-x-1 hover:text-white">Contact</a>
+            <a href="./privacy.html" class="w-fit transition hover:translate-x-1 hover:text-white">Privacy Policy</a>
+            <a href="./terms.html" class="w-fit transition hover:translate-x-1 hover:text-white">Terms &amp; Conditions</a>
+
           </div>
         </div>
 
         <!-- Contact -->
         <div>
-          <p class="text-xl font-bold text-amberpurple-soft">Contact</p>
-          <div class="mt-5 space-y-3 text-sm leading-7 text-white/75">
-            <p class="flex items-start gap-3">
-              <i class="fas fa-envelope mt-2 text-amberpurple-soft" aria-hidden="true"></i>
-              <a class="transition hover:text-white" href="mailto:info@ambersalon.com">info@ambersalon.com</a>
-            </p>
-            <p class="flex items-start gap-3">
-              <i class="fas fa-phone mt-2  text-amberpurple-soft" aria-hidden="true"></i>
-              <a class="transition hover:text-white" href="tel:+919512517604">+91 95125 17604</a>
-            </p>
-            <p class="flex items-start gap-3">
-              <i class="fas fa-map-marker-alt mt-2 text-amberpurple-soft" aria-hidden="true"></i>
-              <span>A/114, 1st floor, Sanskrit Galleria, Subhash Chowk, Tarun Nagar Part 2, Memnagar, Ahmedabad,
-                Gujarat 380052</span>
-            </p>
+          <h3 class="text-xl font-bold text-amberpurple-soft">Contact Us</h3>
+
+          <div class="mt-5 space-y-4 text-sm leading-7 text-white/75">
+
+            <!-- Email -->
+            <a href="mailto:info@ambersalon.com"
+              class="group flex items-start gap-3 transition hover:text-white">
+              <i class="fas fa-envelope mt-2 shrink-0 text-amberpurple-soft"></i>
+              <span class="break-all">info@ambersalon.com</span>
+            </a>
+
+            <!-- Phone -->
+            <a href="tel:+919512517604"
+              class="group flex items-start gap-3 transition hover:text-white">
+              <i class="fas fa-phone mt-2 shrink-0 text-amberpurple-soft"></i>
+              <span>+91 95125 17604</span>
+            </a>
+
+            <!-- Google Maps -->
+            <a href="https://www.google.com/maps/search/?api=1&query=A%2F114%2C+Sanskrit+Galleria%2C+Subhash+Chowk%2C+Memnagar%2C+Ahmedabad+380052"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex items-start gap-3 transition hover:text-white">
+
+              <i class="fas fa-map-marker-alt mt-2 shrink-0 text-amberpurple-soft"></i>
+
+              <span>
+                A/114, 1st Floor, Sanskrit Galleria, Subhash Chowk, Tarun Nagar Part 2, Memnagar, Ahmedabad, Gujarat 380052
+                <span class="mt-1 block text-xs font-semibold text-amberpurple-soft">Get Directions ↗</span>
+              </span>
+
+            </a>
+
           </div>
         </div>
 
       </div>
 
-      <div class="mt-10 border-t border-white/20 pt-6 text-sm text-white/75">
+      <!-- Copyright -->
+      <div class="relative z-10 mt-10 border-t border-white/20 pt-6 text-center text-xs leading-6 text-white/75 sm:text-sm sm:text-left">
+
         © <span data-current-year></span> Amber Salon by Heer. All rights reserved.
+
       </div>
 
     </div>
   </div>
 </footer>
+
+<!-- Auto Update Copyright Year -->
+<script>
+  document.querySelectorAll('[data-current-year]').forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
+</script>

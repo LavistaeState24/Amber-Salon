@@ -34,7 +34,7 @@
       <!-- ============ HERO ============ -->
       <section class="relative overflow-hidden bg-gradient-to-br from-amberpurple-soft/35 via-amberpurple-ivory to-amberpurple-ivory/70 py-16 sm:py-20 lg:py-24">
         <div class="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-amberpurple-soft/30 blur-3xl"></div>
-        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_0.85fr] lg:gap-16 lg:px-8">
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
           <div class="relative z-10" data-gsap="hero-copy">
             <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-amberpurple-rich/15 bg-white/80 px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.24em] text-amberpurple-rich shadow-sm sm:text-xs">
               <i class="fa-solid fa-heart"></i> Our story, your glow
@@ -59,10 +59,10 @@
             </div>
           </div>
 
-          <div class="relative mx-auto w-full max-w-lg lg:justify-self-end" data-gsap="hero-image">
-            <div class="absolute -left-5 -top-5 h-24 w-24 rounded-3xl border border-amberpurple-rich/15 sm:-left-7 sm:-top-7 sm:h-32 sm:w-32"></div>
+          <div class="relative mx-auto w-full max-w-2xl lg:justify-self-end" data-gsap="hero-image">
+            <div class="absolute -left-5 -top-5 h-64 w-auto rounded-3xl border border-amberpurple-rich/15 sm:-left-7 sm:-top-7 sm:h-32 sm:w-32"></div>
             <div class="relative overflow-hidden rounded-[2rem] border-[6px] border-white shadow-2xl shadow-amberpurple-deep/15">
-              <img src="./assets/p4.png" alt="The welcoming interior of Amber Salon" class="aspect-[4/3] w-full object-cover sm:aspect-[5/4]" />
+              <img src="./assets/room2.jpeg" alt="The welcoming interior of Amber Salon" class="aspect-[16/9] w-full object-cover sm:aspect-[5/4]" />
               <div class="absolute inset-0 bg-gradient-to-t from-amberpurple-deep/50 via-transparent to-transparent"></div>
               <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white sm:bottom-7 sm:left-7 sm:right-7">
                 <div>
@@ -133,23 +133,33 @@
       </section>
 
       <!-- ============ FOUNDER QUOTE ============ -->
-      <section class="bg-gradient-to-b from-white to-amberpurple-ivory/20 py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div data-gsap="fade-up" class="rounded-3xl bg-white p-8 text-center shadow-xl ring-1 ring-amberpurple-deep/10 sm:p-12">
-            <i class="fa-solid fa-quote-left mb-4 text-3xl text-amberpurple-rich/40 animate-pulse"></i>
-            <p class="font-display text-2xl leading-snug text-amberpurple-deep sm:text-3xl">
-              "Beauty should enhance who you already are — not hide it. My goal has always been
-              to make every client feel seen, cared for, and confident."
-            </p>
-            <p class="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-amberpurple-rich">
-              — Heer Raval, Founder
-            </p>
-          </div>
-        </div>
-      </section>
+ 
+<section class="relative bg-[url('../assets/room1.jpeg')] bg-cover bg-center bg-no-repeat py-16 sm:py-20">
+
+  <!-- Black Background Overlay -->
+  <div class="absolute inset-0 bg-black/80"></div>
+
+  <div class="relative z-10 mx-auto max-w-2xl px-4 sm:px-6 lg:px-8">
+    <div data-gsap="fade-up" class="rounded-3xl bg-white/85 p-8 text-center shadow-xl ring-1 ring-amberpurple-deep/10 backdrop-blur-sm sm:p-12">
+
+      <i class="fa-solid fa-quote-left mb-4 text-3xl text-amberpurple-rich/40 animate-pulse"></i>
+
+      <p class="font-display text-2xl leading-snug text-amberpurple-deep sm:text-3xl">
+        "Beauty should enhance who you already are — not hide it. My goal has always been
+        to make every client feel seen, cared for, and confident."
+      </p>
+
+      <p class="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-amberpurple-rich">
+        — Heer Raval, Founder
+      </p>
+
+    </div>
+  </div>
+</section>
+
 
       <!-- ============ PHILOSOPHY / 4 PILLARS ============ -->
-      <section id="philosophy" class="py-20 sm:py-24">
+      <section id="philosophy" class="py-20 sm:py-24 bg-gradient-to-br from-amberpurple-soft/35 via-amberpurple-ivory to-amberpurple-ivory/70">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div class="mb-10 max-w-2xl" data-gsap="fade-up">
             <p class="mb-3 text-xs font-extrabold uppercase tracking-[0.28em] text-amberpurple-rich sm:text-sm">
@@ -291,7 +301,7 @@
       </section>
 
       <!-- ============ CLIENT VOICES ============ -->
-    <section id="testimonials" class="py-20 sm:py-24">
+    <section id="testimonials" class="py-20 sm:py-24 bg-gradient-to-br from-amberpurple-soft/35 via-amberpurple-ivory to-amberpurple-ivory/70">
       <div class="section-wrap">
 
         <div class="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
