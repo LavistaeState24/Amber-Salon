@@ -9,7 +9,7 @@
 
   var CONSENT_KEY = "amberSalonCookieConsent";
   var VIEW_360_SEEN_KEY = "amberSalonView360Seen";
-  var VIEW_360_URL = "./demo.html";
+  var VIEW_360_URL = "./360tour.html";
   var calmMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function safeGet(storage, key) {
